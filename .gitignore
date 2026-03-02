@@ -1,0 +1,15 @@
+# Data folder (the one with all csv)
+TripAdvisorTrainingDataProject1/
+TripAdvisor*/        # (optional) covers variants
+
+# Any CSV anywhere
+*.csv
+
+# Usual python junk (safe)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
+env/
